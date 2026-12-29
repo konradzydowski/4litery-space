@@ -11,6 +11,7 @@
 <meta property="og:url" content="https://4litery.space/">
 <link rel="canonical" href="https://4litery.space/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101C3A'/%3E%3Cg fill='%23FBF6B2'%3E%3Ccircle cx='32' cy='17' r='11'/%3E%3Ccircle cx='47' cy='28' r='11'/%3E%3Ccircle cx='41' cy='46' r='11'/%3E%3Ccircle cx='23' cy='46' r='11'/%3E%3Ccircle cx='17' cy='28' r='11'/%3E%3C/g%3E%3Ccircle cx='32' cy='32' r='8' fill='%23101C3A'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("4l-theme")||(matchMedia("(prefers-color-scheme: light)").matches?"day":"night");document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100,500;100,800;112,800;125,800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -264,9 +265,13 @@ footer a{text-decoration:underline}
 <script>
 (function(){
   var root=document.documentElement, lab=document.getElementById('tlabel');
-  function set(t){root.setAttribute('data-theme',t);lab.textContent=t==='night'?'Noc':'Dzień';try{localStorage.setItem('4l-theme',t)}catch(e){}}
-  try{var s=localStorage.getItem('4l-theme');if(s)set(s)}catch(e){}
-  document.getElementById('theme').addEventListener('click',function(){set(root.getAttribute('data-theme')==='night'?'day':'night')});
+  var mq=window.matchMedia?window.matchMedia('(prefers-color-scheme: light)'):null;
+  var saved=null;try{saved=localStorage.getItem('4l-theme')}catch(e){}
+  function auto(){return mq&&mq.matches?'day':'night'}
+  function set(t,keep){root.setAttribute('data-theme',t);lab.textContent=t==='night'?'Noc':'Dzień';if(keep){saved=t;try{localStorage.setItem('4l-theme',t)}catch(e){}}}
+  set(saved||auto(),false);
+  if(mq){var onchg=function(){if(!saved)set(auto(),false)};if(mq.addEventListener)mq.addEventListener('change',onchg);else if(mq.addListener)mq.addListener(onchg)}
+  document.getElementById('theme').addEventListener('click',function(){set(root.getAttribute('data-theme')==='night'?'day':'night',true)});
 
   var links=[].slice.call(document.querySelectorAll('nav.pills a'));
   var ids=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
