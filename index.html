@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cztery Litery | treści social media dla firm</title>
+<meta name="description" content="Przyjeżdżamy, nagrywamy, oddajemy miesiąc treści. Rolki, zdjęcia, prowadzenie profili i reklamy Meta dla firm. Darmowy audyt profilu.">
+<meta property="og:title" content="Cztery Litery | treści social media dla firm">
+<meta property="og:description" content="Przyjeżdżamy, nagrywamy, oddajemy miesiąc treści. Jeden dzień zdjęciowy, content na miesiąc.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://4litery.space/">
+<link rel="canonical" href="https://4litery.space/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312312B'/%3E%3Ctext x='32' y='47' font-family='Arial Black,Arial' font-weight='900' font-size='44' text-anchor='middle' fill='%23FF7A59'%3E4%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --coral:#FF7A59; --lime:#C9E265; --sky:#8FD3E8;
+  --f-head:'Bricolage Grotesque','Helvetica Neue',Arial,sans-serif;
+  --f-body:'Manrope','Helvetica Neue',Arial,sans-serif;
+}
+html[data-theme="night"]{
+  --bg:#12312B; --bg2:#0B211D; --ink:#F1EADB; --mute:rgba(241,234,219,.62); --line:rgba(241,234,219,.28);
+  --btn-bg:#F1EADB; --btn-ink:#12312B; --tile1:#C9E265; --tile2:#0B211D; --tile3:#F1EADB; --tile4:#8FD3E8; --tile-ink:#12312B;
+}
+html[data-theme="day"]{
+  --bg:#F1EADB; --bg2:#E6DDC8; --ink:#12312B; --mute:rgba(18,49,43,.64); --line:rgba(18,49,43,.28);
+  --btn-bg:#12312B; --btn-ink:#F1EADB; --tile1:#C9E265; --tile2:#12312B; --tile3:#FFFDF6; --tile4:#8FD3E8; --tile-ink:#12312B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.55;transition:background .3s,color .3s;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1320px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--f-head);letter-spacing:-.035em;line-height:1.02}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--bg2);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:var(--f-head);font-weight:800;font-size:32px;letter-spacing:-.05em;display:flex;align-items:baseline}
+.logo .n{color:var(--coral);font-size:38px}
+nav{display:flex;align-items:center;gap:30px;font-size:15px}
+nav a.l span{color:var(--mute);margin-right:8px}
+.toggle{display:flex;align-items:center;gap:10px;background:none;border:0;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.toggle i{width:46px;height:26px;border:1.5px solid var(--ink);border-radius:30px;position:relative;display:block}
+.toggle i::after{content:"";position:absolute;top:3px;left:3px;width:17px;height:17px;border-radius:50%;background:var(--ink);transition:transform .25s}
+html[data-theme="day"] .toggle i::after{transform:translateX(20px)}
+.pill{background:var(--coral);color:#1b0d08;padding:11px 22px;border-radius:40px;font-weight:600;font-size:15px}
+
+/* hero */
+.meta{display:flex;justify-content:space-between;gap:24px;padding:26px 0 14px;border-bottom:1px solid var(--line);font-size:15px;margin-top:8px}
+.meta ul{display:flex;gap:34px;list-style:none}
+.meta ul span{color:var(--mute);margin-right:8px}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;gap:60px;align-items:center;padding:90px 0 70px}
+.hero h1{font-size:clamp(46px,7.2vw,112px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.art{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:1/1;max-width:430px;width:100%;justify-self:end}
+.art div{position:relative;overflow:hidden}
+.art svg{width:100%;height:100%;display:block}
+.hero-foot{display:grid;grid-template-columns:1.35fr 1fr;gap:60px;border-top:1px solid var(--line);padding:34px 0 80px;align-items:start}
+.hero-foot p{font-size:22px;line-height:1.4;max-width:520px}
+.cta{display:flex;align-items:center;justify-content:space-between;background:var(--btn-bg);color:var(--btn-ink);padding:22px 28px;font-weight:600;font-size:19px;transition:transform .2s;max-width:430px;justify-self:end;width:100%}
+.cta:hover{transform:translateY(-3px)}
+.cta-wrap{justify-self:end;max-width:430px;width:100%}
+.note{font-size:14px;color:var(--mute);text-align:center;margin-top:14px}
+
+/* sections */
+section{padding:100px 0;border-top:1px solid var(--line)}
+section.alt{background:var(--bg2)}
+.sec{display:grid;grid-template-columns:250px 1fr;gap:20px}
+.tag{font-size:15px;color:var(--mute);padding-top:12px}
+.tag b{color:var(--ink);font-weight:500;margin-left:8px}
+h2{font-size:clamp(38px,5vw,68px);font-weight:700;margin-bottom:56px}
+.rows{border-top:1.5px solid var(--ink)}
+.row{display:grid;grid-template-columns:70px 1.1fr 1.3fr 60px;gap:24px;align-items:center;padding:30px 12px;border-bottom:1px solid var(--line);transition:background .25s,padding .25s}
+.row:hover{background:rgba(255,255,255,.05);padding-left:24px}
+.row .no{font-family:var(--f-head);font-size:22px;font-weight:700}
+.row .t{font-family:var(--f-head);font-size:26px;font-weight:500;letter-spacing:-.02em}
+.row .d{color:var(--mute)}
+.row svg{width:40px;height:40px}
+.after{margin-top:34px;color:var(--mute);font-size:19px}
+
+/* portfolio */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card .img{aspect-ratio:4/5;overflow:hidden}
+.card .img svg{width:100%;height:100%;display:block;transition:transform .5s}
+.card:hover .img svg{transform:scale(1.05)}
+.card hr{border:0;border-top:1px solid var(--line);margin:22px 0}
+.card h3{font-size:28px;font-weight:600;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.card h3 s{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--coral);color:#1b0d08;font-size:17px;text-decoration:none;font-family:var(--f-body)}
+.card p{color:var(--mute);font-size:16.5px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.contact .lead{font-size:20px;color:var(--mute);max-width:440px}
+.contact .lead b{color:var(--ink);font-weight:600}
+form{display:flex;flex-direction:column;gap:8px}
+.fh{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:6px}
+label{display:grid;grid-template-columns:34px 1fr;align-items:center;border-bottom:1px solid var(--line);padding:16px 0;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+label span{grid-column:2}
+label input,label textarea{grid-column:2;margin-top:6px;background:none;border:0;outline:0;color:var(--ink);font:500 19px var(--f-body);width:100%;resize:none;letter-spacing:0;text-transform:none}
+label:focus-within{border-bottom-color:var(--coral)}
+button.send{margin-top:22px;display:flex;justify-content:space-between;align-items:center;background:var(--coral);color:#1b0d08;border:0;font:700 19px var(--f-body);padding:22px 28px;cursor:pointer;transition:transform .2s}
+button.send:hover{transform:translateY(-3px)}
+.legal{font-size:13.5px;color:var(--mute);margin-top:14px}
+.legal a{text-decoration:underline}
+
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{text-decoration:underline}
+
+@media (max-width:980px){
+  .hero,.hero-foot,.contact,.sec{grid-template-columns:1fr}
+  .hero{padding-top:50px;gap:40px}
+  .art,.cta-wrap,.cta{justify-self:start}
+  .meta ul{display:none}
+  .cards{grid-template-columns:1fr}
+  .row{grid-template-columns:44px 1fr 40px}
+  .row .d{grid-column:2/3;grid-row:2}
+  nav a.l,.toggle b{display:none}
+  .sec{gap:6px}
+  section{padding:70px 0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="logo" aria-label="Cztery Litery"><span class="n">4</span>LITERY</a>
+    <nav>
+      <a class="l" href="#uslugi"><span>01</span>Usługi</a>
+      <a class="l" href="#realizacje"><span>02</span>Realizacje</a>
+      <button class="toggle" id="theme" aria-label="Zmień motyw"><i></i><b id="tlabel" style="font-weight:500">Noc</b></button>
+      <a class="pill" href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="meta">
+    <span>Cztery Litery</span>
+    <ul><li><span>01</span>Rolki i wideo</li><li><span>02</span>Prowadzenie profili</li><li><span>03</span>Zdjęcia</li><li><span>04</span>Reklamy Meta</li></ul>
+    <span>2026</span>
+  </div>
+
+  <div class="hero">
+    <h1>Przyjeżdżamy, nagrywamy, <em>oddajemy miesiąc treści.</em></h1>
+    <div class="art" aria-hidden="true">
+      <div style="background:var(--tile1)"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="31" fill="var(--tile2)"/></svg></div>
+      <div style="background:var(--tile2)"><svg viewBox="0 0 100 100"><g fill="var(--tile3)"><circle cx="50" cy="28" r="17"/><circle cx="50" cy="72" r="17"/><circle cx="28" cy="50" r="17"/><circle cx="72" cy="50" r="17"/></g><circle cx="50" cy="50" r="13" fill="var(--coral)"/></svg></div>
+      <div style="background:var(--tile3)"><svg viewBox="0 0 100 100"><path d="M10 100 A40 40 0 0 1 90 100 Z" fill="var(--coral)"/></svg></div>
+      <div style="background:var(--tile4)"><svg viewBox="0 0 100 100"><text x="50" y="92" text-anchor="middle" font-family="Bricolage Grotesque,Arial Black,Arial" font-weight="800" font-size="108" fill="var(--tile-ink)">4</text></svg></div>
+    </div>
+  </div>
+
+  <div class="hero-foot">
+    <p>Produkcja treści social media u Ciebie, w jeden dzień zdjęciowy. Content na miesiąc z głowy. Bez strategii na 40 slajdów.</p>
+    <div class="cta-wrap">
+      <a class="cta" href="#kontakt">Zamów audyt profilu <span>&rarr;</span></a>
+      <div class="note">Darmowy audyt profilu. Odpowiedź w 24 godz.</div>
+    </div>
+  </div>
+</div>
+
+<section id="uslugi" class="alt">
+  <div class="wrap sec">
+    <div class="tag">01<b>Usługi</b></div>
+    <div>
+      <h2>Robimy 4 rzeczy</h2>
+      <div class="rows">
+        <div class="row"><span class="no">01</span><span class="t">Rolki i wideo</span><span class="d">Nagrywamy u Ciebie, przesyłamy do oceny.</span><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="var(--coral)"/></svg></div>
+        <div class="row"><span class="no">02</span><span class="t">Prowadzenie profili</span><span class="d">Robimy to za Ciebie. Piszemy, wrzucamy, odpisujemy.</span><svg viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" fill="var(--sky)"/></svg></div>
+        <div class="row"><span class="no">03</span><span class="t">Zdjęcia</span><span class="d">Produktu, wnętrza, ludzi i przede wszystkim Ciebie.</span><svg viewBox="0 0 40 40"><path d="M1 28 A19 19 0 0 1 39 28 Z" fill="var(--lime)"/></svg></div>
+        <div class="row"><span class="no">04</span><span class="t">Reklamy Meta</span><span class="d">Kampanie i budżet pod okiem, dobieramy grupę docelową.</span><svg viewBox="0 0 40 40"><path d="M1 39 V1 A38 38 0 0 1 39 39 Z" fill="var(--coral)"/></svg></div>
+      </div>
+      <p class="after">Nie marnujemy Twojego czasu. Rób to, na czym się znasz.</p>
+    </div>
+  </div>
+</section>
+
+<section id="realizacje">
+  <div class="wrap sec">
+    <div class="tag">02<b>Realizacje</b></div>
+    <div>
+      <h2>Co z tego wychodzi?</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="img"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="#E9B8A0"/><circle cx="200" cy="215" r="120" fill="#FF7A59"/><ellipse cx="200" cy="415" rx="170" ry="60" fill="#12312B"/><circle cx="150" cy="195" r="14" fill="#12312B"/><circle cx="250" cy="195" r="14" fill="#12312B"/><path d="M160 255 Q200 290 240 255" stroke="#12312B" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M95 130 Q70 70 125 90 Q130 120 120 140Z M305 130 Q330 70 275 90 Q270 120 280 140Z" fill="#C0553A"/></svg></div>
+          <hr><h3>Lolarize <s>&#8599;</s></h3>
+          <p>Aplikacja, w której właściciele psów trzymają dokumenty i szczepienia swojego zwierzaka. Profil startował od zera, bez ani jednego wideo. Nagrywamy aplikację tam, gdzie naprawdę się jej używa: u weterynarza, na spacerze, przed wyjazdem. Rolki z napisami, teksty i kalendarz na miesiąc do przodu. Założyciel wchodzi i publikuje.</p>
+        </article>
+        <article class="card">
+          <div class="img"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="#8FD3E8"/><circle cx="110" cy="150" r="70" fill="#F1EADB"/><circle cx="270" cy="230" r="95" fill="#C9E265"/><circle cx="170" cy="360" r="80" fill="#FF7A59"/><circle cx="320" cy="400" r="45" fill="#12312B"/><rect x="40" y="430" width="200" height="14" fill="#12312B"/></svg></div>
+          <hr><h3>Varsovia Society <s>&#8599;</s></h3>
+          <p>Varsovia Society robi eventy w Warszawie. Zajmujemy się marketingiem eventów, contentem, designem i strategią rozwoju profilu: całą otoczką wokół wydarzeń, nie tylko zdjęciami z imprezy.</p>
+        </article>
+        <article class="card">
+          <div class="img"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="#C9E265"/><path d="M40 470 L40 200 Q40 60 200 60 Q360 60 360 200 L360 470 Z" fill="#12312B"/><path d="M200 130 C150 190 150 270 200 360 C250 270 250 190 200 130Z" fill="#C9E265"/><path d="M200 360 L200 215" stroke="#12312B" stroke-width="7" stroke-linecap="round"/><path d="M200 300 L168 262 M200 270 L232 232" stroke="#12312B" stroke-width="6" stroke-linecap="round"/><circle cx="318" cy="105" r="26" fill="#FF7A59"/></svg></div>
+          <hr><h3>Matcha Cha <s>&#8599;</s></h3>
+          <p>Matcha Cha sprzedaje matchę i potrzebuje contentu, który ją pokaże: rolek, zdjęć produktu i profilu, który zachęca do zakupu. Nagrywamy u marki w Trójmieście, w jeden dzień zdjęciowy, a z niego powstaje materiał na cały miesiąc.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="alt">
+  <div class="wrap sec">
+    <div class="tag">03<b>Kontakt</b></div>
+    <div class="contact">
+      <div>
+        <h2>Wyślij nam link do profilu.</h2>
+        <p class="lead">W dzień roboczy dostajesz <b>4 rzeczy, które zmienilibyśmy u Ciebie w pierwszej kolejności.</b> Za darmo, bez prezentacji na godzinę. Odzywamy się w ciągu 24 godzin.</p>
+      </div>
+      <form id="f" novalidate>
+        <div class="fh"><span>Formularz</span><span>Odpowiedź w 24 godz.</span></div>
+        <label><b>01</b><span>Link do profilu lub strony</span><input name="link" type="text" autocomplete="url" required></label>
+        <label><b>02</b><span>Telefon</span><input name="tel" type="tel" autocomplete="tel"></label>
+        <label><b>03</b><span>E-mail</span><input name="mail" type="email" autocomplete="email" required></label>
+        <label><b>04</b><span>Jak możemy Ci pomóc? (opcjonalnie)</span><textarea name="msg" rows="2"></textarea></label>
+        <button class="send" type="submit">Wyślij zgłoszenie <span>&rarr;</span></button>
+        <p class="legal" id="status" aria-live="polite">Po kliknięciu otworzy się Twoja poczta z gotową wiadomością. Wysyłając ją, przekazujesz nam swoje dane, żebyśmy mogli odpowiedzieć. Szczegóły w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Cztery Litery</span>
+    <span><a href="mailto:konrad.zbikowski@4litery.com">konrad.zbikowski@4litery.com</a> &middot; <a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, lab=document.getElementById('tlabel');
+  function set(t){root.setAttribute('data-theme',t);lab.textContent=t==='night'?'Noc':'Dzień';try{localStorage.setItem('4l-theme',t)}catch(e){}}
+  try{var s=localStorage.getItem('4l-theme');if(s)set(s)}catch(e){}
+  document.getElementById('theme').addEventListener('click',function(){set(root.getAttribute('data-theme')==='night'?'day':'night')});
+
+  var f=document.getElementById('f'), st=document.getElementById('status');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f), link=(d.get('link')||'').trim(), mail=(d.get('mail')||'').trim();
+    if(!link||!/^\S+@\S+\.\S+$/.test(mail)){st.textContent='Podaj link do profilu lub strony oraz poprawny adres e-mail.';return}
+    var body='Link do profilu lub strony: '+link+'\nTelefon: '+(d.get('tel')||'')+'\nE-mail: '+mail+'\n\n'+(d.get('msg')||'');
+    window.location.href='mailto:konrad.zbikowski@4litery.com?subject='+encodeURIComponent('Audyt profilu: '+link)+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
