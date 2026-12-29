@@ -111,7 +111,8 @@ h2{font-size:clamp(34px,4.6vw,68px);line-height:1;margin-bottom:56px}
 
 /* cards */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{transition:transform .5s var(--ease)}
+.card{position:relative;transition:transform .5s var(--ease)}
+.card h3 a::after{content:"";position:absolute;inset:0;z-index:3}
 .card:hover{transform:translateY(-8px)}
 .card .img{position:relative;aspect-ratio:4/5;overflow:hidden;clip-path:inset(0 0 100% 0);transition:clip-path 1.2s var(--ease);transition-delay:var(--d,0s)}
 html:not(.js) .card .img,.card.in .img{clip-path:inset(0)}
@@ -243,17 +244,17 @@ footer .big{display:block;width:100%;height:auto;margin-bottom:50px}
       <div class="cards">
         <article class="card">
           <div class="img"><b>01</b><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="#F1A237"/><circle cx="200" cy="250" r="104" fill="#662837"/><circle cx="166" cy="236" r="12" fill="#F3EEE7"/><circle cx="234" cy="236" r="12" fill="#F3EEE7"/><path d="M166 280 Q200 308 234 280" stroke="#F3EEE7" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M120 178 Q94 122 142 138 Q152 162 142 186Z M280 178 Q306 122 258 138 Q248 162 258 186Z" fill="#662837"/><ellipse cx="200" cy="490" rx="170" ry="60" fill="#F3EEE7"/></svg></div>
-          <hr><h3>Lolarize <s>&#8599;</s></h3>
+          <hr><h3><a href="/realizacje/lolarize/">Lolarize</a> <s>&#8599;</s></h3>
           <p>Aplikacja, w której właściciele psów trzymają dokumenty i szczepienia swojego zwierzaka. Profil startował od zera, bez ani jednego wideo. Przyjechaliśmy i nagraliśmy aplikację tam, gdzie naprawdę się jej używa: u weterynarza, na spacerze, przed wyjazdem. Rolki z napisami, teksty i kalendarz na miesiąc do przodu. Założyciel wchodzi i publikuje.</p>
         </article>
         <article class="card" style="--d:.15s">
           <div class="img"><b>02</b><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="#97ADE8"/><image href="clover.png" x="40" y="130" width="200" height="200"/><image href="clover-tint.png" x="170" y="290" width="210" height="210"/><circle cx="322" cy="190" r="30" fill="#F1A237"/></svg></div>
-          <hr><h3>Varsovia Society <s>&#8599;</s></h3>
+          <hr><h3><a href="/realizacje/varsovia-society/">Varsovia Society</a> <s>&#8599;</s></h3>
           <p>Varsovia Society robi eventy w Warszawie. Zajęliśmy się marketingiem eventów, contentem, designem i strategią rozwoju profilu: całą otoczką wokół wydarzeń, nie tylko zdjęciami z imprezy.</p>
         </article>
         <article class="card" style="--d:.3s">
           <div class="img"><b>03</b><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><rect width="400" height="500" fill="#E4D8C9"/><path d="M110 500 L110 262 Q110 130 200 130 Q290 130 290 262 L290 500Z" fill="#662837"/><path d="M200 186 C164 230 164 290 200 354 C236 290 236 230 200 186Z" fill="#E4D8C9"/><path d="M200 354 L200 246" stroke="#662837" stroke-width="6" stroke-linecap="round"/><path d="M200 308 L178 284 M200 282 L222 258" stroke="#662837" stroke-width="5" stroke-linecap="round"/><circle cx="326" cy="150" r="30" fill="#F1A237"/><circle cx="76" cy="380" r="21" fill="#97ADE8"/></svg></div>
-          <hr><h3>Matcha Cha <s>&#8599;</s></h3>
+          <hr><h3>Matcha Cha</h3>
           <p>Matcha Cha sprzedaje matchę i potrzebuje contentu, który ją pokaże: rolek, zdjęć produktu i profilu, który zachęca do zakupu. Nagrywamy u marki w Trójmieście, w jeden dzień zdjęciowy, a z niego powstaje materiał na cały miesiąc.</p>
         </article>
       </div>
